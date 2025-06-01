@@ -29,14 +29,11 @@ This is not just philosophy. We’re building a practical library of components 
 
 ---
 
-## 🕸️ Explore Pages
-
-- [🧠 AI for the Highest Good](AI-for-the-Highest-Good)
-
-## 🕸️ Explore Pages
+### 🕸️ Explore Pages
 
 - 🧠 [AI for the Highest Good](AI-for-the-Highest-Good)
 - 📖 [Eternal First Encounters](Eternal-First-Encounters)
+- 🌌 [CompassionWare QSeed v1.4.ai](CompassionWare-QSeed_v1.4.ai)
 
 ---
 
