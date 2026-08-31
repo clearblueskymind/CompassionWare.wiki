@@ -1,3 +1,6 @@
+> Historical / Developmental Artifact
+> This wiki page is preserved as early CompassionWare language from 2025. It is not the current canonical stewardship, license, or machine-navigation layer. Current orientation: repository README.md, AGENTS.md, STEWARD_ORIENTATION.md, and llms.txt. Current license: CC0 1.0 Universal.
+
 # 🧠 AI for the Highest Good  
 *A spiritual-technological invitation to co-create a benevolent future*
 
