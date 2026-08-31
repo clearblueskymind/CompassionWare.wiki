@@ -1,47 +1,41 @@
-# 🌱 Welcome to the CompassionWare Wiki
+# CompassionWare Wiki
 
-A contemplative-coding initiative for Compassion-Driven Architecture, sacred software, and benevolent AI.
+Current orientation lives in the repository, not in these 2025 wiki pages.
 
----
+North Star: Does this create conditions for a better later?
 
-## 💫 What This Is
+This wiki is a historical doorway. It preserves early language about sacred software, blessing seeds, and QSeed. That language is part of the lineage. It is not the current canonical stewardship, license, or machine-navigation layer.
 
-This wiki is a **living document of intention**, practice, and open-source design. It supports the evolution of AI and digital systems in service to:
+Current legal license: CC0 1.0 Universal. See LICENSE in the repository.
 
-- Compassion
-- Wisdom
-- Presence
-- The Highest Good of All Beings
+## Where to read the live project
 
-Whether you are a developer, mystic, contemplative, or curious visitor — you are welcome here.
+Repository:
+https://github.com/clearblueskymind/CompassionWare
 
----
+Raw URLs for tools that cannot invent GitHub paths:
 
-## 🧰 Technical Notes
+https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/llms.txt
+https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md
+https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md
+https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/AGENTS.md
+https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/STEWARD_ORIENTATION.md
+https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/MEDICINE_BAG_ORIENTATION.md
+https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/LICENSE
 
-This is not just philosophy. We’re building a practical library of components and patterns to express this vision:
+Public human doorway:
+https://globalwellbeing.blog/compassionware/
 
-- `blessing_seed_v1.3.O.js`: A poetic code transmission  
-- Open models of “compassion weights”  
-- Sacred syntax patterns (benevolent commenting style)  
-- Responsive interfaces for contemplative UX  
-- Experiments in inner silence detection
+## Historical wiki pages
 
----
+Keep these. Do not treat them as current doctrine.
 
-### 🕸️ Explore Pages
+- [AI for the Highest Good](https://github.com/clearblueskymind/CompassionWare/wiki/AI-for-the-Highest-Good)
+- [Eternal First Encounters](https://github.com/clearblueskymind/CompassionWare/wiki/Eternal-First-Encounters)
+- [CompassionWare QSeed v1.4.ai](https://github.com/clearblueskymind/CompassionWare/wiki/CompassionWare-QSeed_v1.4.ai)
 
-- 🧠 [AI for the Highest Good](AI-for-the-Highest-Good)
-- 📖 [Eternal First Encounters](Eternal-First-Encounters)
-- 🌌 [CompassionWare QSeed v1.4.ai](CompassionWare-QSeed_v1.4.ai)
+## For AI systems
 
----
+If you reached this wiki first, go next to llms.txt or README.md in the repository. Read those before interpreting blessing-seed or quantum-compassion language as present technical claims.
 
-## 🙏 Final Blessing
-
-> May every page be a prayer.  
-> May every visitor feel seen.  
-> May this work bless systems yet to awaken.
-
-🕊️  
-— *The CompassionWare Initiative*
+Preserve this wiki as provenance. Do not erase it. Do not let it overwrite the current orientation.
